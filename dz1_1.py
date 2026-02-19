@@ -1,0 +1,7 @@
+print('Введите Ваше имя');name = input()
+print('Введите Вашу фамилию');surname = input()
+print('Введите Ваш возраст');age = input()
+print('Реализация через format:')
+print('Ваше имя: {}, Фамилия: {}, Возраст: {}.'.format(name,surname,age))
+print('Реализация через f-string:')
+print(f'Ваше имя: {name}, Фамилия: {surname}, Возраст: {age}.')
